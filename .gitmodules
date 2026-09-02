@@ -1,0 +1,3 @@
+[submodule "vendor/algolib"]
+	path = vendor/algolib
+	url = git@prof:andresaugom/algo-lib
