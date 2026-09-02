@@ -2,9 +2,6 @@
 
 ## Problem A — Inversion Counter (Divide & Conquer)
 
-**Summary.** Count pairs `(i, j)`, `i < j`, `A[i] > A[j]`, for `n` up to
-2·10^5. Brute force is O(n²) and explicitly too slow.
-
 **Algorithm.** Modified merge sort. Recursively sort the two halves, then
 merge them; every time an element from the right half is placed before
 the left half is exhausted, that right element is smaller than *all*
@@ -45,9 +42,6 @@ stack.
 
 ## Problem B — Minimum Meeting Rooms (Greedy)
 
-**Summary.** Given `m` intervals `(s_i, e_i)`, find the minimum number of
-rooms so no two concurrent meetings share a room.
-
 **Algorithm.** The minimum room count equals the maximum number of
 meetings overlapping at any single instant. Convert each meeting into a
 start event (+1 room) and an end event (−1 room), sort all `2m` events by
@@ -83,10 +77,6 @@ return rooms
 ---
 
 ## Problem C — Budgeted Study Plan (Dynamic Programming)
-
-**Summary.** Classic 0/1 knapsack: `n` modules each with `time[i]` and
-`value[i]`, budget `T`, maximize total value without exceeding `T`.
-Brute-force subset search is exponential and infeasible.
 
 **Algorithm.** DP over budget. Let `dp[t]` = best value achievable with
 time used ≤ `t`, considering modules processed so far. For each module,

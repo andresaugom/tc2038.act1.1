@@ -16,3 +16,7 @@ Input: `n` then `n` integers (whitespace/newline separated).
 Output: one integer, the inversion count.
 
 `first_attempt.c` is my original O(n²) CLI-args version, kept for reference only — not built or tested.
+
+## First attempt
+
+See `first_attempt.c`, this was my first implementation. 

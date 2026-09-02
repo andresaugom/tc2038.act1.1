@@ -17,3 +17,7 @@ Input: `n T` then `n` lines of `time value`.
 Output: one integer, the maximum achievable value.
 
 `first_attempt.c` is my complete original branch-and-bound CLI-args version, kept for reference only — not built or tested.
+
+## First attempt
+
+See `first_attempt.c`, this was my first implementation. 
